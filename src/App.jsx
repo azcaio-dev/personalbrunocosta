@@ -1,7 +1,7 @@
 import React from 'react'
 import {
   Activity, ArrowRight, BarChart3, ChevronDown, Dumbbell, HeartPulse, Instagram,
-  Menu, MessageCircle, MonitorPlay, ShieldCheck, Sparkles, Target, Trophy,
+  Menu, MessageCircle, MonitorPlay, ShieldCheck, Sparkles, Target,
   Users, Weight, X, Zap
 } from 'lucide-react'
 
@@ -129,20 +129,6 @@ function Method() {
   </section>
 }
 
-function SocialProof() {
-  return <section className="proof section">
-    <div className="proof-top">
-      <div><SectionLabel>UMA COMUNIDADE EM MOVIMENTO</SectionLabel><h2>EVOLUÇÃO COMEÇA<br/><em>COM UMA ESCOLHA.</em></h2></div>
-      <div className="followers"><strong>40,1<span> mil</span></strong><small>SEGUIDORES NO INSTAGRAM</small><a href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={16}/> @brunocosta.personal</a></div>
-    </div>
-    <div className="proof-bottom">
-      <div className="proof-note"><Trophy/><span>Inspire-se, aprenda e acompanhe conteúdos sobre treino e evolução.</span></div>
-      <a className="button button-outline" href={INSTAGRAM} target="_blank" rel="noreferrer">Acompanhar no Instagram <ArrowRight size={17}/></a>
-    </div>
-    <p className="proof-disclaimer">Resultados variam de pessoa para pessoa. O acompanhamento deve respeitar as necessidades e condições individuais.</p>
-  </section>
-}
-
 const steps = [
   { title: 'Você chama no WhatsApp', text: 'Conta seu objetivo, sua rotina e onde você treina hoje.' },
   { title: 'Recebe um plano para o seu caso', text: 'Treino montado com base no seu ponto de partida e na sua meta.' },
@@ -222,7 +208,6 @@ export default function App() {
       <Services/>
       <Method/>
       <HowItWorks/>
-      <SocialProof/>
       <FAQ/>
       <Contact/>
     </main>
